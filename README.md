@@ -79,7 +79,7 @@ From inside the container shell:
 | `ls /` | Shows the Alpine rootfs only; host directories are not visible |
 | `hostname hacked` | Denied with `Operation not permitted` (capabilities dropped) |
 | `mkdir test` | Terminated with `Bad system call` (seccomp filter) |
-| `:()\{ :\|:& \};:` | Fork-bomb hits `pids.max` ceiling and fails safely |
+| `:(){ :\|:& };:` | Fork-bomb hits `pids.max` ceiling and fails safely |
 
 ## Disclaimer
 
